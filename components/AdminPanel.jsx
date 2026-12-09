@@ -5,6 +5,7 @@ const blank = { slug: '', en: { name: '', desc: '' }, ar: { name: '', desc: '' }
 
 export default function AdminPanel({ d }) {
   const [authed, setAuthed] = useState(null);
+  const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [tab, setTab] = useState('products');
@@ -24,9 +25,10 @@ export default function AdminPanel({ d }) {
   async function login(e) {
     e.preventDefault();
     setError('');
-    const res = await fetch('/api/admin/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password }) });
-    if (!res.ok) return setError('Wrong password');
+    const res = await fetch('/api/admin/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, password }) });
+    if (!res.ok) return setError('Wrong email or password');
     setPassword('');
+    setEmail('');
     load();
   }
 
@@ -51,10 +53,10 @@ export default function AdminPanel({ d }) {
   if (!authed) {
     return (
       <form onSubmit={login} style={{ maxWidth: 380 }}>
-        <div className="field"><label>{d.admin.password}</label><input type="password" value={password} onChange={(e) => setPassword(e.target.value)} /></div>
+        <div className="field"><label>{d.admin.email}</label><input type="email" autoComplete="username" value={email} onChange={(e) => setEmail(e.target.value)} /></div>
+        <div className="field"><label>{d.admin.password}</label><input type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} /></div>
         {error ? <p className="err">{error}</p> : null}
         <button className="btn primary" type="submit">{d.admin.login}</button>
-        <p className="muted" style={{ fontSize: 12.5, marginTop: 12 }}>The password is set by the store owner in the deployment settings.</p>
       </form>
     );
   }
