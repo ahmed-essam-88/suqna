@@ -54,7 +54,7 @@ export default function AdminPanel({ d }) {
         <div className="field"><label>{d.admin.password}</label><input type="password" value={password} onChange={(e) => setPassword(e.target.value)} /></div>
         {error ? <p className="err">{error}</p> : null}
         <button className="btn primary" type="submit">{d.admin.login}</button>
-        <p className="muted" style={{ fontSize: 12.5, marginTop: 12 }}>Demo password: suqna-admin (set ADMIN_PASSWORD on the deployment to change it).</p>
+        <p className="muted" style={{ fontSize: 12.5, marginTop: 12 }}>The password is set by the store owner in the deployment settings.</p>
       </form>
     );
   }
