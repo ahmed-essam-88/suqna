@@ -1,0 +1,206 @@
+[
+  {
+    "id": "kilim-rug",
+    "slug": "kilim-rug",
+    "en": {
+      "name": "Cotton kilim rug",
+      "desc": "Hand-woven cotton rug, 160x230 cm, warm clay tones."
+    },
+    "ar": {
+      "name": "سجادة كيليم قطن",
+      "desc": "سجادة قطن منسوجة يدويًا ١٦٠×٢٣٠ سم بألوان طينية دافئة."
+    },
+    "price": 1450,
+    "category": "home",
+    "stock": 18,
+    "image": "/products/kilim-rug.svg",
+    "featured": true
+  },
+  {
+    "id": "wall-mirror",
+    "slug": "wall-mirror",
+    "en": {
+      "name": "Round wall mirror",
+      "desc": "60 cm brass-framed mirror that brightens a hallway or bedroom wall."
+    },
+    "ar": {
+      "name": "مرآة حائط دائرية",
+      "desc": "مرآة بقطر ٦٠ سم بإطار نحاسي بتفتّح الحيطة في المدخل أو الأوضة."
+    },
+    "price": 890,
+    "category": "home",
+    "stock": 7,
+    "image": "/products/wall-mirror.svg",
+    "featured": false
+  },
+  {
+    "id": "sheet-set",
+    "slug": "sheet-set",
+    "en": {
+      "name": "Cotton sheet set",
+      "desc": "Sateen cotton sheet set: fitted sheet, flat sheet and two pillowcases."
+    },
+    "ar": {
+      "name": "طقم ملايات قطن",
+      "desc": "طقم ملايات قطن ساتان: شرشف بمطاط وشرشف عادي وكيسين مخدة."
+    },
+    "price": 640,
+    "category": "home",
+    "stock": 25,
+    "image": "/products/sheet-set.svg",
+    "featured": false
+  },
+  {
+    "id": "cookware-set",
+    "slug": "cookware-set",
+    "en": {
+      "name": "Steel cookware set",
+      "desc": "Five stainless pots with glass lids, induction ready."
+    },
+    "ar": {
+      "name": "طقم حلل استانلس",
+      "desc": "خمس حلل استانلس بغطا زجاج، تنفع على كل البوتاجازات."
+    },
+    "price": 2300,
+    "category": "kitchen",
+    "stock": 6,
+    "image": "/products/cookware-set.svg",
+    "featured": false
+  },
+  {
+    "id": "coffee-grinder",
+    "slug": "coffee-grinder",
+    "en": {
+      "name": "Hand coffee grinder",
+      "desc": "Conical burr grinder in beech wood, grinds for filter or espresso."
+    },
+    "ar": {
+      "name": "مطحنة قهوة يدوية",
+      "desc": "مطحنة يدوية بشفرة مخروطية وخشب زان، تطحن للفلتر أو الإسبريسو."
+    },
+    "price": 780,
+    "category": "kitchen",
+    "stock": 14,
+    "image": "/products/coffee-grinder.svg",
+    "featured": true
+  },
+  {
+    "id": "glass-cups",
+    "slug": "glass-cups",
+    "en": {
+      "name": "Glass cup set",
+      "desc": "Six double-wall glasses for tea or iced coffee."
+    },
+    "ar": {
+      "name": "طقم أكواب زجاج",
+      "desc": "ستة أكواب زجاج بجدار مزدوج للشاي أو القهوة الباردة."
+    },
+    "price": 320,
+    "category": "kitchen",
+    "stock": 30,
+    "image": "/products/glass-cups.svg",
+    "featured": false
+  },
+  {
+    "id": "tumbler",
+    "slug": "tumbler",
+    "en": {
+      "name": "Insulated tumbler",
+      "desc": "500 ml double-wall steel tumbler, keeps drinks hot for six hours."
+    },
+    "ar": {
+      "name": "كوب حراري",
+      "desc": "كوب استانلس ٥٠٠ مل بجدار مزدوج، بيحفظ سخونة المشروب ٦ ساعات."
+    },
+    "price": 450,
+    "category": "kitchen",
+    "stock": 22,
+    "image": "/products/tumbler.svg",
+    "featured": false
+  },
+  {
+    "id": "headphones",
+    "slug": "headphones",
+    "en": {
+      "name": "Bluetooth headphones",
+      "desc": "Over-ear wireless headphones with 40 hour battery and a cable for wired use."
+    },
+    "ar": {
+      "name": "سماعة بلوتوث",
+      "desc": "سماعة لاسلكية على الأذن ببطارية ٤٠ ساعة وكابل للاستخدام السلكي."
+    },
+    "price": 1250,
+    "category": "tech",
+    "stock": 9,
+    "image": "/products/headphones.svg",
+    "featured": true
+  },
+  {
+    "id": "fast-charger",
+    "slug": "fast-charger",
+    "en": {
+      "name": "65W fast charger",
+      "desc": "Two-port GaN charger that powers a laptop and a phone together."
+    },
+    "ar": {
+      "name": "شاحن سريع ٦٥ واط",
+      "desc": "شاحن GaN بمنفذين يشحن اللابتوب والموبايل في نفس الوقت."
+    },
+    "price": 590,
+    "category": "tech",
+    "stock": 17,
+    "image": "/products/fast-charger.svg",
+    "featured": false
+  },
+  {
+    "id": "desk-lamp",
+    "slug": "desk-lamp",
+    "en": {
+      "name": "LED desk lamp",
+      "desc": "Dimmable desk lamp with three colour temperatures and a USB port."
+    },
+    "ar": {
+      "name": "مصباح مكتب LED",
+      "desc": "مصباح مكتب بدرجات إضاءة وحرارة لون مختلفة ومنفذ USB."
+    },
+    "price": 720,
+    "category": "tech",
+    "stock": 11,
+    "image": "/products/desk-lamp.svg",
+    "featured": true
+  },
+  {
+    "id": "facial-steamer",
+    "slug": "facial-steamer",
+    "en": {
+      "name": "Facial steamer",
+      "desc": "Compact steamer with a 10 minute cycle and a measured cup."
+    },
+    "ar": {
+      "name": "جهاز بخار للوجه",
+      "desc": "جهاز بخار صغير بدورة ١٠ دقايق وكوب معيار."
+    },
+    "price": 980,
+    "category": "care",
+    "stock": 8,
+    "image": "/products/facial-steamer.svg",
+    "featured": false
+  },
+  {
+    "id": "skincare-set",
+    "slug": "skincare-set",
+    "en": {
+      "name": "Skincare set",
+      "desc": "Cleanser, toner and moisturiser in one box for a simple daily routine."
+    },
+    "ar": {
+      "name": "طقم عناية بالبشرة",
+      "desc": "غسول وتونر ومرطب في علبة واحدة لروتين يومي بسيط."
+    },
+    "price": 540,
+    "category": "care",
+    "stock": 20,
+    "image": "/products/skincare-set.svg",
+    "featured": false
+  }
+]
