@@ -1,18 +1,1 @@
-[
-  {
-    "id": "SQ-H0I8X47",
-    "createdAt": "2026-12-09T18:37:43.138Z",
-    "items": [
-      {
-        "slug": "kilim-rug",
-        "name": "Cotton kilim rug",
-        "nameAr": "سجادة كيليم قطن",
-        "price": 1450,
-        "qty": 1
-      }
-    ],
-    "total": 1450,
-    "method": "manual-transfer",
-    "status": "pending"
-  }
-]
+[]
