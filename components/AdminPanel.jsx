@@ -119,16 +119,14 @@ export default function AdminPanel({ d }) {
         </div>
       ) : (
         <table className="admin-table">
-          <thead><tr><th>ID</th><th>{d.admin.customer}</th><th>Items</th><th>{d.admin.total}</th><th>{d.admin.ref}</th><th>{d.admin.status}</th></tr></thead>
+          <thead><tr><th>ID</th><th>Items</th><th>{d.admin.total}</th><th>{d.admin.status}</th></tr></thead>
           <tbody>
-            {orders.length === 0 ? <tr><td colSpan="6" className="muted">No orders yet.</td></tr> : null}
+            {orders.length === 0 ? <tr><td colSpan="4" className="muted">No orders yet.</td></tr> : null}
             {orders.map((o) => (
               <tr key={o.id}>
                 <td dir="ltr">{o.id}<div className="muted" style={{ fontSize: 11 }}>{new Date(o.createdAt).toLocaleString()}</div></td>
-                <td>{o.customer.name}<div className="muted" style={{ fontSize: 12 }} dir="ltr">{o.customer.phone}</div><div className="muted" style={{ fontSize: 12 }}>{o.customer.address} {o.customer.city}</div></td>
                 <td>{o.items.map((i) => `${i.slug} ×${i.qty}`).join(', ')}</td>
                 <td>{o.total} EGP</td>
-                <td dir="ltr">{o.reference || '—'}</td>
                 <td style={{ whiteSpace: 'nowrap' }}>
                   <select value={o.status} onChange={(e) => setStatus(o.id, e.target.value)}>
                     <option value="pending">{d.order.pending}</option>

@@ -1,30 +1,28 @@
 import { NextResponse } from 'next/server';
-import { getOrders, saveOrders } from '@/lib/store';
+import { getOrders, saveOrders, findProduct } from '@/lib/store';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(req) {
   try {
     const body = await req.json();
-    const { customer = {}, items = [], total = 0 } = body;
-    if (!customer.name || !customer.phone || !items.length) {
-      return NextResponse.json({ error: 'missing customer or items' }, { status: 400 });
+    const raw = Array.isArray(body.items) ? body.items.slice(0, 40) : [];
+    const items = [];
+    for (const i of raw) {
+      const p = await findProduct(String(i.slug || ''));
+      const qty = Math.max(1, Math.min(99, Math.floor(Number(i.qty) || 0)));
+      if (!p || !qty) continue;
+      items.push({ slug: p.slug, name: p.en.name, nameAr: p.ar.name, price: Number(p.price), qty });
     }
+    if (!items.length) return NextResponse.json({ error: 'missing items' }, { status: 400 });
+    const total = items.reduce((n, i) => n + i.price * i.qty, 0);
     const orders = await getOrders();
     const id = `SQ-${Date.now().toString(36).toUpperCase().slice(-5)}${Math.floor(Math.random() * 90 + 10)}`;
     const order = {
       id,
       createdAt: new Date().toISOString(),
-      customer: {
-        name: String(customer.name).slice(0, 120),
-        phone: String(customer.phone).slice(0, 40),
-        address: String(customer.address || '').slice(0, 300),
-        city: String(customer.city || '').slice(0, 80),
-        note: String(customer.note || '').slice(0, 300),
-      },
-      items: items.map((i) => ({ slug: i.slug, name: i.name, nameAr: i.nameAr, price: Number(i.price), qty: Number(i.qty) })),
-      total: Number(total),
-      reference: String(customer.ref || '').slice(0, 80),
+      items,
+      total,
       method: 'manual-transfer',
       status: 'pending',
     };
