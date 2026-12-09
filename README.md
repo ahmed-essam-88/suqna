@@ -11,4 +11,4 @@ A complete Next.js online store: catalogue, product pages, search and category f
 
 ## Privacy
 
-The site never stores a visitor's name, phone, address, note or transfer reference. Orders and enrolments keep only a reference, item or course, quantity, amount, status and timestamp. Visitors send their details to the owner privately over WhatsApp.
+The site never stores a visitor's name, phone, address, note or transfer reference. Orders and enrolments keep only a reference, item or course, quantity, amount, status and timestamp. Visitors type their details into the form, but those stay in the browser: the page builds a WhatsApp message to the owner from them and nothing is sent to the server.
